@@ -26,6 +26,7 @@ icons_path = os.path.join(project_dir, 'assets', 'weather')
 WEATHER_ICONS = {
     "day": {
         "Chance Rain Showers": "cloud.sun.rain@3x.png",
+        "Chance Showers and Thunderstorms": "cloud.bolt.rain@3x.png",
         "Cloudy": "cloud@3x.png",
         "Mostly Cloudy": "cloud@3x.png",
         "Mostly Sunny": "sun.max@3x.png",
@@ -34,6 +35,8 @@ WEATHER_ICONS = {
         "Rain": "cloud.rain@3x.png",
         "Rain Showers": "cloud.rain@3x.png",
         "Rain Showers Likely": "cloud.rain@3x.png",
+        "Showers and Thunderstorms": "cloud.bolt.rain@3x.png",
+        "Showers and Thunderstorms Likely": "cloud.bolt.rain@3x.png",
         "Slight Chance Light Rain": "cloud.rain@3x.png",
         "Slight Chance Rain Showers": "cloud.rain@3x.png",
         "Sunny": "sun.max@3x.png",
@@ -49,6 +52,9 @@ WEATHER_ICONS = {
         "Patchy Drizzle": "cloud.drizzle@3x.png",
         "Rain": "cloud.rain@3x.png",
         "Rain Showers": "cloud.rain@3x.png",
+        "Rain Showers Likely": "cloud.rain@3x.png",
+        "Showers and Thunderstorms": "cloud.bolt.rain@3x.png",
+        "Showers and Thunderstorms Likely": "cloud.bolt.rain@3x.png",
         "Slight Chance Light Rain": "cloud.rain@3x.png",
         "Slight Chance Rain Showers": "cloud.rain@3x.png",
     },
